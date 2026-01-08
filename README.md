@@ -72,7 +72,6 @@ EstoqueConsole/
 │   └── Servico/
 │       ├── InventarioServico.cs
 │       └── CsvArmazenamento.cs
-└── README.md
 ```
 > A pasta `data/` pode conter arquivos CSV de exemplo para facilitar a execução inicial do sistema.
 Caso não exista, ela é criada automaticamente na primeira execução.
